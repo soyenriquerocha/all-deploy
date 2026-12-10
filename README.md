@@ -6,11 +6,11 @@
 
 **Takes any website, app, API or agent from "it runs on my laptop" to "it's live on the internet" — and refuses to skip the safety audit on the way.**
 
-[![CI](https://github.com/Hainrixz/all-deploy/actions/workflows/ci.yml/badge.svg)](https://github.com/Hainrixz/all-deploy/actions/workflows/ci.yml)
+[![CI](https://github.com/soyenriquerocha/all-deploy/actions/workflows/ci.yml/badge.svg)](https://github.com/soyenriquerocha/all-deploy/actions/workflows/ci.yml)
 [![License: MIT](docs/badges/license.svg)](LICENSE)
 [![Claude Code skill](docs/badges/claude-code-skill.svg)](https://claude.com/claude-code)
 
-🌐 [tododeia.com](https://tododeia.com) · 📸 [@soyenriquerocha](https://instagram.com/soyenriquerocha) · 📦 [Latest release](https://github.com/Hainrixz/all-deploy/releases/latest)
+🌐 [tododeia.com](https://tododeia.com) · 📸 [@soyenriquerocha](https://instagram.com/soyenriquerocha) · 📦 [Latest release](https://github.com/soyenriquerocha/all-deploy/releases/latest)
 
 **[English](#english)  ·  [Español](#español)**
 
@@ -66,7 +66,7 @@ One command inside Claude Code walks the same path, phases 0 through 6, every ti
 ### Install (30 seconds)
 
 ```bash
-git clone https://github.com/Hainrixz/all-deploy.git ~/.claude/skills/all-deploy
+git clone https://github.com/soyenriquerocha/all-deploy.git ~/.claude/skills/all-deploy
 ```
 
 That's it — `/all-deploy` now works inside Claude Code. To update later:
@@ -75,7 +75,7 @@ That's it — `/all-deploy` now works inside Claude Code. To update later:
 cd ~/.claude/skills/all-deploy && git pull
 ```
 
-Prefer a single file? Download `all-deploy.skill` from the [Releases page](https://github.com/Hainrixz/all-deploy/releases/latest) and use Claude Code's skill installer.
+Prefer a single file? Download `all-deploy.skill` from the [Releases page](https://github.com/soyenriquerocha/all-deploy/releases/latest) and use Claude Code's skill installer.
 
 > **First run tip.** The skill will point you at the `fewer-permission-prompts` skill. Running it once on your project seeds an allowlist so you're not approving every individual deploy command.
 
@@ -170,7 +170,7 @@ Two more things worth knowing before you pick, both in [`references/static-hosti
 
 The hosting is free on all five. **The domain never is** — around $10–15/year, and none of them include one. [`references/custom-domain.md`](references/custom-domain.md) has the DNS records per host.
 
-More targets (Fly, Modal, Hugging Face Spaces) — [open an issue](https://github.com/Hainrixz/all-deploy/issues) to vote for yours.
+More targets (Fly, Modal, Hugging Face Spaces) — [open an issue](https://github.com/soyenriquerocha/all-deploy/issues) to vote for yours.
 
 ### Run it locally instead
 
@@ -304,7 +304,7 @@ Un solo comando dentro de Claude Code recorre el mismo camino, de la fase 0 a la
 ### Instalación (30 segundos)
 
 ```bash
-git clone https://github.com/Hainrixz/all-deploy.git ~/.claude/skills/all-deploy
+git clone https://github.com/soyenriquerocha/all-deploy.git ~/.claude/skills/all-deploy
 ```
 
 Listo — `/all-deploy` ya funciona dentro de Claude Code. Para actualizar después:
@@ -313,7 +313,7 @@ Listo — `/all-deploy` ya funciona dentro de Claude Code. Para actualizar despu
 cd ~/.claude/skills/all-deploy && git pull
 ```
 
-¿Prefieres un solo archivo? Descarga `all-deploy.skill` desde la [página de Releases](https://github.com/Hainrixz/all-deploy/releases/latest) y úsalo con el instalador de skills de Claude Code.
+¿Prefieres un solo archivo? Descarga `all-deploy.skill` desde la [página de Releases](https://github.com/soyenriquerocha/all-deploy/releases/latest) y úsalo con el instalador de skills de Claude Code.
 
 > **Tip para la primera corrida.** El skill te va a señalar el skill `fewer-permission-prompts`. Correrlo una vez sobre tu proyecto deja preparada una allowlist para que no tengas que aprobar cada comando de deploy uno por uno.
 
@@ -408,7 +408,7 @@ Dos cosas más que conviene saber antes de elegir, las dos en [`references/stati
 
 El hosting es gratis en los cinco. **El dominio nunca lo es** — unos $10–15 USD al año, y ninguno lo incluye. [`references/custom-domain.md`](references/custom-domain.md) trae los registros DNS de cada host.
 
-Vienen más targets (Fly, Modal, Hugging Face Spaces) — [abre un issue](https://github.com/Hainrixz/all-deploy/issues) para votar por el tuyo.
+Vienen más targets (Fly, Modal, Hugging Face Spaces) — [abre un issue](https://github.com/soyenriquerocha/all-deploy/issues) para votar por el tuyo.
 
 ### Correrlo local en vez de desplegar
 

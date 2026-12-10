@@ -23,7 +23,7 @@ Thanks for your interest in contributing. This skill is part of the [Tododeia](h
 ### Dev setup
 
 ```bash
-git clone https://github.com/Hainrixz/all-deploy.git
+git clone https://github.com/soyenriquerocha/all-deploy.git
 cd all-deploy
 
 # Symlink into your Claude Code skills directory so changes are live immediately:
@@ -143,7 +143,7 @@ Gracias por tu interés en contribuir. Este skill es parte de la comunidad [Todo
 ### Setup de desarrollo
 
 ```bash
-git clone https://github.com/Hainrixz/all-deploy.git
+git clone https://github.com/soyenriquerocha/all-deploy.git
 cd all-deploy
 
 # Symlink al directorio de skills de Claude Code para ver cambios en vivo:

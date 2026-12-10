@@ -45,7 +45,7 @@ Vercel's free plan counts *"receiving payment to create, update, or host the sit
 **Claude Code** — copy the skill in directly:
 
 ```bash
-git clone https://github.com/Hainrixz/all-deploy.git /tmp/all-deploy
+git clone https://github.com/soyenriquerocha/all-deploy.git /tmp/all-deploy
 cp -R /tmp/all-deploy/cowork-plugin/skills/publish-website ~/.claude/skills/
 ```
 
@@ -99,7 +99,7 @@ El plan gratis de Vercel cuenta como uso comercial *"recibir pago por crear, act
 **Claude Code** — copia la skill directo:
 
 ```bash
-git clone https://github.com/Hainrixz/all-deploy.git /tmp/all-deploy
+git clone https://github.com/soyenriquerocha/all-deploy.git /tmp/all-deploy
 cp -R /tmp/all-deploy/cowork-plugin/skills/publish-website ~/.claude/skills/
 ```
 

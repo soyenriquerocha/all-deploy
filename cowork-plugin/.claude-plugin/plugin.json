@@ -6,8 +6,8 @@
     "name": "Enrique Rocha",
     "url": "https://tododeia.com"
   },
-  "homepage": "https://github.com/Hainrixz/all-deploy",
-  "repository": "https://github.com/Hainrixz/all-deploy",
+  "homepage": "https://github.com/soyenriquerocha/all-deploy",
+  "repository": "https://github.com/soyenriquerocha/all-deploy",
   "license": "MIT",
   "keywords": ["deploy", "static site", "hosting", "website", "github pages", "cloudflare pages", "netlify"]
 }
