@@ -49,6 +49,7 @@ REQUIRED_FILES = [
     "references/targets/netlify.md",
     "references/targets/github-pages.md",
     "references/targets/render.md",
+    "references/targets/floo.md",
     "assets/templates/Dockerfile.node",
     "assets/templates/Dockerfile.python",
     "assets/templates/docker-compose.example.yml",
