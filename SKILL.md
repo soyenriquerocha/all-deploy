@@ -6,7 +6,7 @@ description: >
   HTML/CSS/JS pages and static sites (Astro, Hugo, Jekyll, Eleventy, Vite) as
   well as Next, Remix, Nuxt, SvelteKit, FastAPI, Flask, Express, MCP servers,
   Claude Agent SDK scripts, Python workers, and Dockerized projects. Routes to free static hosts — Cloudflare Pages,
-  Netlify, GitHub Pages, Render — or to Vercel, Railway, Docker+SSH VPS, or a
+  Netlify, GitHub Pages, Render — or to Vercel, Railway, Floo, Docker+SSH VPS, or a
   cloudflared tunnel, and can also run the project locally. Use when the user
   says "/all-deploy", "/deploy", "/despliega", "deploy this", "ship this",
   "push to prod", "get this online", "publish my website", "sube mi página
@@ -159,6 +159,7 @@ Present the ranked candidates from Phase 1 with one-line rationales. User picks 
 - `references/targets/netlify.md` — static sites needing a form; drag-and-drop
 - `references/targets/github-pages.md` — portfolio, docs, demos already on GitHub
 - `references/targets/render.md` — static sites, low traffic
+- `references/targets/floo.md` — agent-built internal tools and full-stack apps needing Postgres, auth, cron, or storage, deployed via remote MCP
 
 For `PROJECT_CLASS: static`, read `references/static-hosting.md` **before** presenting candidates. It carries the comparison, the free-tier limits, and the commercial-use matrix — and the question that actually decides the ranking: **"is anyone being paid in connection with this page?"** A yes removes Vercel Hobby (*"receiving payment to create, update, or host the site"* is commercial usage under its Fair Use terms) and usually GitHub Pages too.
 
@@ -185,6 +186,7 @@ With the target chosen, verify its CLI is installed and authenticated. Do not au
 - **Netlify:** `netlify status` (install: `! npm install -g netlify-cli`; login: `! netlify login`).
 - **GitHub Pages:** `gh auth status` (install: `! brew install gh`; login: `! gh auth login`).
 - **Render:** dashboard or `render.yaml`; the CLI (`render login`) is optional and unverified for creating static sites.
+- **Floo:** no CLI; connect the remote MCP server (`https://api.getfloo.com/mcp`, OAuth sign-in approved by the user, or `FLOO_KEY` bearer header headless) and verify with `list_orgs`. See `references/targets/floo.md`.
 
 If the check fails, stop and surface the install/login command. Resume from Phase 3.5 after the user reports done.
 
@@ -293,6 +295,7 @@ Serve the publish directory, not the project root — serving the root hides exa
 | Static site, low traffic, already on Render | Render | Fine at that scale — free tier is 5 GB/month |
 | `next.config.*`, `vite.config.*`, `astro.config.*`, SPA, SSG | Vercel | Zero-config, preview URLs, edge network. **Hobby is non-commercial only** |
 | FastAPI / Flask / Express with long-running server | Railway | Simple, fast deploy, DB add-ons available |
+| Internal tool or full-stack app needing Postgres, auth, cron, storage | Floo | Agent deploys and manages it over remote MCP; dev deploy, then promote to prod |
 | Any `Dockerfile` present, DB/volumes needed, self-host preference | Docker + SSH VPS | Full control, stateful-friendly |
 | Local dev running, wants a quick public URL | cloudflared tunnel | No host needed, instant |
 | MCP server | Railway (HTTP mode) or Docker+SSH | See `references/agents.md` |

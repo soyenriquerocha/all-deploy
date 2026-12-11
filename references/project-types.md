@@ -112,6 +112,7 @@ Creating a fresh project when one is already linked duplicates infrastructure an
 | Static site, one-time, no git repo | Netlify Drop | Cloudflare Pages (direct upload) |
 | `next.config.*` / `vite.config.*` / `astro.config.*`, personal project | Vercel | Cloudflare Pages |
 | FastAPI / Flask / Express (long-running) | Railway | Docker+SSH |
+| Internal tool / full-stack app needing Postgres, auth, cron, or storage | Floo | Railway |
 | `Dockerfile` + `docker-compose.yml` | Docker+SSH | Railway (if single service) |
 | MCP server | see `agents.md` | — |
 | Claude Agent SDK script | Railway (worker) | Docker+SSH |
